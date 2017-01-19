@@ -22,3 +22,4 @@
 4. Within Visual Studio 2013, rebuild **CIMEL.Setup**
 5. Go to the physical folder of the project **CIMEL.Setup**, locate the Package.bat and run it, which will copy the .msi to the physical folder of the project **CIMELPackage**
 6. Commit and Push the changes of **CIMELPackage**
+7. Repeat #1 to #6, to build for each of the three branches.
