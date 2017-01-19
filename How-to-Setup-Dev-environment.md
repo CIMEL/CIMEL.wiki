@@ -15,3 +15,5 @@
  > Log4net
 
  > newtonsoft.json
+4. Download and Install matlab runtime, version 2012Ra
+5. (optional) Install SuperDog toolkit if needs to develop the SuperDog version
