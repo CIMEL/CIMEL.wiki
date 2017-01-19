@@ -11,6 +11,7 @@
  > master: without super dog
 
  > Nolog: without super dog and logo icons
-3. Within Visual Studio 2013, download the third-part libs through Nuget
+3. Within Visual Studio 2013, download the third-part libs through Nuget 
  > Log4net
+
  > newtonsoft.json
